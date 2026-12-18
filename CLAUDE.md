@@ -1,6 +1,6 @@
 # 3PyD
 
-Local web UI (NiceGUI) around yt-dlp and ffmpeg. Personal project being prepared for a public GitHub release.
+Local web UI (NiceGUI) around yt-dlp and ffmpeg. Public repo: https://github.com/m7md-3w/3PyD (MIT).
 
 **Read [docs/roadmap.md](docs/roadmap.md) first**: it holds the plan, the current phase and open decisions.
 

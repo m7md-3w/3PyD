@@ -10,8 +10,8 @@ The code stays broadly as it is: fixes and light features, no rewrite.
 
 ## 2. Make it safe to publish
 - [ ] Sign out of the YouTube sessions whose cookies are in the old git history
-- [ ] Publish from a clean history (decision 1)
-- [ ] Stop tracking `.nicegui/`, `metadata.json` and `archieve/`
+- [x] Publish from a clean history (decision 1)
+- [x] Stop tracking `.nicegui/`, `metadata.json` and `archieve/`
 - [x] Listen on this computer only by default, with `--lan` to open it to the network (C2), and stop hardcoding the storage secret
 
 ## 3. Fix the logic
@@ -44,11 +44,12 @@ Remote use: out of scope for now. Never port forwarding: the app has no login.
 
 ## 7. Rename and release
 - [x] Apply the name 3PyD to `pyproject.toml` and the UI
-- [ ] Name the new GitHub repo `3PyD` (the README's clone URL assumes it)
+- [x] Name the new GitHub repo `3PyD`
 - [ ] Add a screenshot of the app to the README
 - [x] Write `README.md`: install, usage, notice
-- [ ] Test a fresh clone on Linux and Windows
-- [ ] Make the repo public
+- [x] Test a fresh clone on Linux
+- [ ] Test a fresh clone on Windows
+- [x] Make the repo public (2026-12-18): https://github.com/m7md-3w/3PyD
 
 ## Decisions (2026-12-18)
 1. **Git history**: publish from a new repo with a single first commit. This repo stays private as the archive.
