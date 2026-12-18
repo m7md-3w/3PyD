@@ -1,0 +1,14 @@
+cookies.txt
+.venv/
+venv/
+__pycache__/
+*.pyc
+3wsh-YT_downloads/
+3PyD-Downloads/
+old.*
+logs/
+archive/
+metadata.json
+.nicegui/
+config.toml
+.storage_secret
