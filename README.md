@@ -11,6 +11,15 @@ Download videos and audio from YouTube through a simple web page that runs on yo
 - Use it from your phone on your home network, and save files straight to it
 - Extra tools to find and fix audio that plays on one side
 
+## Screenshots
+<p>
+  <img src="docs/images/home-phone.png" width="23%" alt="Home page on a narrow screen: theme selector and the network (LAN) switch">
+</p>
+
+<p>
+  <img src="docs/images/downloader.png" width="70%" alt="Downloader page: the download form in the middle, with job cards and their consoles on both sides">
+</p>
+
 ## Requirements
 Supported: **Linux (x86-64)** and **Windows (x64)**.
 
